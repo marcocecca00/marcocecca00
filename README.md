@@ -54,7 +54,7 @@ I'm an experimental physicist and Ph.D. candidate at the Department of Physics i
 <tr>
 <td width="50%" valign="top">
 
-**🧊 [geantCAD](https://github.com/marcocecca00/geantCAD)**<br/>
+**🧊 [PHYDRAS]([https://github.com/marcocecca00/geantCAD](https://phydras.com/))**<br/>
 Interactive CAD-like editor: draw your detector in 3D, get a full Geant4 project out.<br/>
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Geant4](https://img.shields.io/badge/Geant4-1F4E79?style=flat-square) ![stars](https://img.shields.io/github/stars/marcocecca00/geantCAD?style=flat-square&color=24c6dc)
 
